@@ -1,0 +1,21 @@
+# Ignore files without extensions as they are likely binaries
+*
+!/**/
+!*.*
+
+*.so
+**.o
+
+# Stuff that the linux kernel buildsystem leaves behind
+*.cmd
+*.ko
+*.mod
+*.mod.c
+Module.symvers
+modules.order
+
+# Some exceptions
+!Makefile
+!Kbuild
+!.clang-format
+!.gitignore

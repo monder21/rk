@@ -1,0 +1,2 @@
+EXTRA_CFLAGS = -Wall -Wextra -g
+obj-m 		 = rk.o
